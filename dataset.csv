@@ -1,0 +1,51 @@
+text,category
+I forgot my password,Technical
+My account is locked,Technical
+App crashes on login,Technical
+Unable to connect to server,Technical
+Website is not loading,Technical
+Application freezes after update,Technical
+Login page is not opening,Technical
+Error 500 on dashboard,Technical
+Unable to upload files,Technical
+Email verification not working,Technical
+Server timeout issue,Technical
+Password reset link expired,Technical
+System is running very slow,Technical
+Database connection failed,Technical
+API is returning error,Technical
+Payment failed,Billing
+Refund not received,Billing
+Invoice is incorrect,Billing
+Double payment deducted,Billing
+Subscription renewal issue,Billing
+Need GST invoice,Billing
+Charged twice for one order,Billing
+Payment is pending,Billing
+Requesting invoice copy,Billing
+Billing amount is incorrect,Billing
+Need refund for cancelled order,Billing
+Transaction failed but money deducted,Billing
+Payment gateway error,Billing
+Wrong subscription charged,Billing
+Update payment method,Billing
+Leave application pending,HR
+Need salary slip,HR
+Update my employee details,HR
+Holiday policy query,HR
+Resignation process,HR
+Joining date confirmation,HR
+Need experience letter,HR
+PF withdrawal process,HR
+Medical leave approval,HR
+Attendance correction request,HR
+Office timings,General
+How to contact support,General
+Product information,General
+Thank you for your help,General
+Where is your office located,General
+How do I create an account,General
+What are your business hours,General
+Need company brochure,General
+Can you share your contact number,General
+How can I provide feedback,General
